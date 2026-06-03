@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>الماسة للتكييف وفلاتر المياه</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f2f2f2;
+text-align:center;
+}
+
+header{
+background:#0077ff;
+color:white;
+padding:30px;
+}
+
+section{
+padding:20px;
+}
+
+.card{
+background:white;
+margin:15px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+padding:15px 25px;
+font-size:18px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin:10px;
+}
+
+.whatsapp{
+background:#25D366;
+color:white;
+}
+
+.service{
+background:#0077ff;
+color:white;
+}
+
+input,textarea{
+
+width:90%;
+padding:12px;
+margin:10px;
+border-radius:6px;
+border:1px solid #ccc;
+
+}
+
+footer{
+
+background:#222;
+color:white;
+padding:20px;
+margin-top:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>الماسة للتكييف وفلاتر المياه</h1>
+
+<p>توريد وتركيب جميع ماركات التكييف وفلاتر المياه</p>
+
+<p>العنوان: ميت غمر - الدقهلية</p>
+
+</header>
+
+<section>
+
+<h2>خدماتنا</h2>
+
+<div class="card">
+توريد وتركيب جميع ماركات التكييف
+</div>
+
+<div class="card">
+تركيب وصيانة فلاتر المياه
+</div>
+
+<div class="card">
+صيانة دورية للتكييفات
+</div>
+
+<div class="card">
+صيانة جميع الأعطال
+</div>
+
+</section>
+
+<section>
+
+<h2>تواصل معنا</h2>
+
+<p>01208768395</p>
+
+<p>01508346417</p>
+
+<button class="whatsapp" onclick="openWhats()">تواصل واتساب</button>
+
+</section>
+
+<section>
+
+<h2>طلب صيانة</h2>
+
+<input id="name" placeholder="اسمك">
+
+<input id="phone" placeholder="رقم التليفون">
+
+<textarea id="problem" placeholder="اكتب العطل"></textarea>
+
+<button class="service" onclick="sendRequest()">ارسال طلب صيانة</button>
+
+</section>
+
+<footer>
+
+<p>© جميع الحقوق محفوظة - شركة الماسة للتكييف وفلاتر المياه</p>
+
+</footer>
+
+<script>
+
+function openWhats(){
+
+window.open("https://wa.me/201508346417")
+
+}
+
+function sendRequest(){
+
+var name=document.getElementById("name").value
+
+var phone=document.getElementById("phone").value
+
+var problem=document.getElementById("problem").value
+
+var message="طلب صيانة%0Aالاسم: "+name+"%0Aالرقم: "+phone+"%0Aالعطل: "+problem
+
+window.open("https://wa.me/201508346417?text="+message)
+
+}
+
+</script>
+
+</body>
+
+</html>
